@@ -1,5 +1,12 @@
 var searchData=
 [
-  ['wrap_5fshared_5fptr_0',['wrap_shared_ptr',['https://tatami-inc.github.io/tatami/namespacetatami.html#a5a07f7937bfdbbe8e355cba20d7c0c3a',1,'tatami']]],
-  ['wrap_5fshared_5fptr_2ehpp_1',['wrap_shared_ptr.hpp',['https://tatami-inc.github.io/tatami/wrap__shared__ptr_8hpp.html',1,'']]]
+  ['value_0',['value',['https://tatami-inc.github.io/tatami/structtatami_1_1CompressedSparseContents.html#ad406234c4c87a0b3cbdd52948d2ae1b1',1,'tatami::CompressedSparseContents::value'],['https://tatami-inc.github.io/tatami/structtatami_1_1FragmentedSparseContents.html#a24193eb145792effdc67d3e1425f1cd2',1,'tatami::FragmentedSparseContents::value'],['https://tatami-inc.github.io/tatami/structtatami_1_1SparseRange.html#a79079e1a7c41b0528542ad9f3ffa3fbd',1,'tatami::SparseRange::value']]],
+  ['value_5ftype_1',['value_type',['https://tatami-inc.github.io/tatami/classtatami_1_1Matrix.html#a3154ad89a70ee70e4f12784f2461fa2d',1,'tatami::Matrix']]],
+  ['variance_2',['variance',['../structtatami__stats_1_1GroupVarianceBuffers.html#a84e735182fe032cff9c7b8182151f4e1',1,'tatami_stats::GroupVarianceBuffers::variance'],['../structtatami__stats_1_1GroupVarianceResult.html#a7b5eed62d9b509969b10857ec86b3a42',1,'tatami_stats::GroupVarianceResult::variance'],['../structtatami__stats_1_1VarianceBuffers.html#ae82682f6f261a5f8361a7e41b435d06f',1,'tatami_stats::VarianceBuffers::variance'],['../structtatami__stats_1_1VarianceResult.html#aa48ad71e29a9ff3e7928a89929a42e95',1,'tatami_stats::VarianceResult::variance'],['../namespacetatami__stats.html#a061f6267cade1a18559a8a2678eeb04a',1,'tatami_stats::variance(bool row, const tatami::Matrix&lt; Value_, Index_ &gt; &amp;mat, VarianceBuffers&lt; Output_ &gt; &amp;output, const VarianceOptions&lt; Output_ &gt; &amp;opt)'],['../namespacetatami__stats.html#ad1438c0b40ee694f9e5429b1019d14f3',1,'tatami_stats::variance(bool row, const tatami::Matrix&lt; Value_, Index_ &gt; &amp;mat, const VarianceOptions&lt; Output_ &gt; &amp;opt)']]],
+  ['variance_2ehpp_3',['variance.hpp',['../variance_8hpp.html',1,'']]],
+  ['variance_5fplaceholder_4',['variance_placeholder',['../structtatami__stats_1_1GroupVarianceOptions.html#a0769436ba2f86ab2d87302206cf48279',1,'tatami_stats::GroupVarianceOptions::variance_placeholder'],['../structtatami__stats_1_1VarianceOptions.html#a8fa8330100dff4c5441409ac0b9f7926',1,'tatami_stats::VarianceOptions::variance_placeholder']]],
+  ['variancebuffers_5',['VarianceBuffers',['../structtatami__stats_1_1VarianceBuffers.html',1,'tatami_stats']]],
+  ['varianceoptions_6',['VarianceOptions',['../structtatami__stats_1_1VarianceOptions.html',1,'tatami_stats']]],
+  ['varianceresult_7',['VarianceResult',['../structtatami__stats_1_1VarianceResult.html',1,'tatami_stats']]],
+  ['vectorptr_8',['VectorPtr',['https://tatami-inc.github.io/tatami/namespacetatami.html#a1a9c70ebcfa94bba3fea89202868f22f',1,'tatami']]]
 ];

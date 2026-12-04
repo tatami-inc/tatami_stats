@@ -1,5 +1,9 @@
 var searchData=
 [
-  ['range_2ehpp_0',['range.hpp',['../range_8hpp.html',1,'(Global Namespace)'],['../skip__nan_2range_8hpp.html',1,'(Global Namespace)']]],
-  ['rss_2ehpp_1',['rss.hpp',['../rss_8hpp.html',1,'(Global Namespace)'],['../skip__nan_2rss_8hpp.html',1,'(Global Namespace)'],['https://ltla.github.io/quickstats/rss_8hpp.html',1,'(Global Namespace)']]]
+  ['singlequantile_2ehpp_0',['SingleQuantile.hpp',['https://ltla.github.io/quickstats/SingleQuantile_8hpp.html',1,'']]],
+  ['skip_5fvalues_2ehpp_1',['skip_values.hpp',['https://ltla.github.io/quickstats/skip__values_8hpp.html',1,'']]],
+  ['sparserange_2ehpp_2',['SparseRange.hpp',['https://tatami-inc.github.io/tatami/SparseRange_8hpp.html',1,'']]],
+  ['sparsifiedwrapper_2ehpp_3',['SparsifiedWrapper.hpp',['https://tatami-inc.github.io/tatami/SparsifiedWrapper_8hpp.html',1,'']]],
+  ['substitute_5fhelpers_2ehpp_4',['substitute_helpers.hpp',['https://tatami-inc.github.io/tatami/substitute__helpers_8hpp.html',1,'']]],
+  ['sum_2ehpp_5',['sum.hpp',['../sum_8hpp.html',1,'']]]
 ];
