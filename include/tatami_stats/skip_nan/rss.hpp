@@ -82,7 +82,7 @@ void rss_direct(bool row, const tatami::Matrix<Value_, Index_>& mat, RssBuffers<
     quickstats::RssOptions<Output_> ropt;
     ropt.mean_placeholder = opt.mean_placeholder;
 
-    if (mat.sparse()) {
+    if (mat.is_sparse()) {
         tatami::Options topt;
         topt.sparse_extract_index = false;
 

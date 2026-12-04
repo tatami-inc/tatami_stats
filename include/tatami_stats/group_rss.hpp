@@ -100,7 +100,7 @@ void group_rss_direct(
     const auto dim = (row ? mat.nrow() : mat.ncol());
     const auto otherdim = (row ? mat.ncol() : mat.nrow());
 
-    if (mat.sparse()) {
+    if (mat.is_sparse()) {
         tatami::parallelize([&](int, Index_ s, Index_ l) -> void {
             auto ext = tatami::consecutive_extractor<true>(mat, row, s, l);
             auto vbuffer = tatami::create_container_of_Index_size<std::vector<Value_> >(otherdim);

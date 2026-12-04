@@ -85,7 +85,7 @@ void quantile(
             }
         );
 
-        if (mat.sparse()) {
+        if (mat.is_sparse()) {
             tatami::Options topt;
             topt.sparse_extract_index = false;
             topt.sparse_ordered_index = false; // we'll be sorting by value anyway.

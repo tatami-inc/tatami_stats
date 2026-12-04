@@ -38,7 +38,7 @@ void count_direct(const bool row, const tatami::Matrix<Value_, Index_>& mat, Out
     const Index_ dim = (row ? mat.nrow() : mat.ncol());
     const Index_ otherdim = (row ? mat.ncol() : mat.nrow());
 
-    if (mat.sparse()) {
+    if (mat.is_sparse()) {
         tatami::Options topt;
         topt.sparse_ordered_index = false;
         const bool count_zero = condition(0);

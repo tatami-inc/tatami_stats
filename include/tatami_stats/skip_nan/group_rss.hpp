@@ -91,7 +91,7 @@ void group_rss_direct(
     const auto dim = (row ? mat.nrow() : mat.ncol());
     const auto otherdim = (row ? mat.ncol() : mat.nrow());
 
-    if (mat.sparse()) {
+    if (mat.is_sparse()) {
         auto full_group_sizes = sanisizer::create<std::vector<Index_> >(num_groups);
         for (Index_ i = 0; i < otherdim; ++i) {
             full_group_sizes[group[i]] += 1;

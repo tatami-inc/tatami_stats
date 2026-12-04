@@ -52,7 +52,7 @@ void group_sum_direct(
     const Index_ dim = (row ? mat.nrow() : mat.ncol());
     const Index_ otherdim = (row ? mat.ncol() : mat.nrow());
 
-    if (mat.sparse()) {
+    if (mat.is_sparse()) {
         tatami::parallelize([&](int, Index_ start, Index_ len) -> void {
             auto ext = tatami::consecutive_extractor<true>(mat, row, start, len);
             auto xbuffer = tatami::create_container_of_Index_size<std::vector<Value_> >(otherdim);

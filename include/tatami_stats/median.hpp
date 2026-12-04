@@ -91,7 +91,7 @@ void median(const bool row, const tatami::Matrix<Value_, Index_>& mat, Output_* 
     const auto dim = (row ? mat.nrow() : mat.ncol());
     const auto otherdim = (row ? mat.ncol() : mat.nrow());
 
-    if (mat.sparse()) {
+    if (mat.is_sparse()) {
         tatami::Options topt;
         topt.sparse_extract_index = false;
         topt.sparse_ordered_index = false; // we'll be sorting by value anyway.

@@ -80,7 +80,7 @@ void group_median(
             sanisizer::reserve(workspace[g], group_sizes[g]);
         }
 
-        if (mat.sparse()) {
+        if (mat.is_sparse()) {
             tatami::Options topt;
             topt.sparse_ordered_index = false;
             auto ext = tatami::consecutive_extractor<true>(mat, row, start, len, topt);
